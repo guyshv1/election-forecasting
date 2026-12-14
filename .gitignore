@@ -2,7 +2,5 @@
 __pycache__/
 *.py[cod]
 external/
-*.csv
-*.json
-*.png
-*.pdf
+.env
+.env.*

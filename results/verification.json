@@ -1,0 +1,20 @@
+{
+  "historical_commit": "e785b75f19e4d855ee8de3b100cef73ddb8bca2a",
+  "historical_cycles": [
+    "2019a",
+    "2019b",
+    "2020",
+    "2021",
+    "2022"
+  ],
+  "modeled_2022_lists": 13,
+  "empirical_filber_weight": 0.15195571654393117,
+  "selected_filber_weight": 0.5,
+  "selected_weight_sum": 0.9999999999999999,
+  "selected_likud": 25,
+  "selected_right_haredi": 57,
+  "selected_total_seats": 120,
+  "empirical_likud": 22,
+  "empirical_right_haredi": 54,
+  "full_seat_table_matches_report": true
+}
