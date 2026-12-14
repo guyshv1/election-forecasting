@@ -1,16 +1,23 @@
 # Election Forecasting — 1st Place at Hebrew University
 
-**A poll-aggregation and historical-calibration project by Guy Scheuerman.**
+**1st place — 26th Knesset Election Forecasting Competition**  
+Department of Statistics and Data Science, The Hebrew University of Jerusalem.
 
-Winner of the **26th Knesset election forecasting competition**, organized by the
-Department of Statistics and Data Science at the Hebrew University of Jerusalem.
+## Start here
+
+| My final presentation | Instructor-published competition results |
+|---|---|
+| **[View the final slides — PDF](docs/election-forecasting-hebrew.pdf)** | **[View the official competition leaderboard](https://barakino.github.io/election-2026-results/)** |
+| [Download the original PowerPoint](docs/election-forecasting-hebrew.pptx) · [Original shared presentation](https://drive.google.com/file/d/1fHFsG3exbOVf0LrBeYLp1QUVgVF3UbA8/view) | [Instructor's GitHub results repository — barakino/election-2026-results](https://github.com/barakino/election-2026-results) |
+
+The presentation explains my model and reviews its errors after the election.
+The instructor's results site is the external source for the competition ranking.
 The turnout forecast broke a tie on the seat-prediction score with the runner-up.
 
-**[Original presentation — Hebrew](docs/election-forecasting-hebrew.pptx)** ·
-**[Full methodology](docs/original-methodology.md)** ·
-**[Full report — PDF](docs/forecast-report.pdf)** ·
-**[Competition results](https://lnkd.in/eFP5nu-g)** ·
-**[LinkedIn post](https://lnkd.in/p/eS4VWqy9)**
+**A poll-aggregation and historical-calibration project by Guy Scheuerman.**
+
+For implementation details: [full methodology](docs/original-methodology.md) ·
+[full report — PDF](docs/forecast-report.pdf) · [reproducibility checks](docs/VALIDATION.md).
 
 ## Approach
 
